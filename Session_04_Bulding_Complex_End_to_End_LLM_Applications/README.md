@@ -5,9 +5,9 @@
 
 ## <h1 align="center" id="heading">Session 4: Building Complex End-to-End LLM Applications</h1>
 
-| 🤓 Pre-work | ⏺️ Recording     | 🖼️ Slides        | 👨‍💻 Repo         |
-|:-----------------|:-----------------|:-----------------|:-----------------|
-| Coming soon! | Coming soon! | Coming soon! | Coming soon! |
+| ⏺️ Recording     | 🖼️ Slides        | 👨‍💻 Repo         | 📄 Homework       | 📁 Feedback       | 
+|:-----------------|:-----------------|:-----------------|:-----------------|:-----------------|
+| [Recording!](https://us02web.zoom.us/rec/share/0XHmXdmnULUwBUsRGaDeHYP6yZcuzZZADyd42X3Nrbxi73X8dUYuC4YSvBHRVxBC.8g8j2q03cpENfEnb) (y^X2R#Qx) | [Slides](https://www.canva.com/design/DAG6SMVEUDw/xmV9dQcJlpCNr-tYpL5hZw/edit?utm_content=DAG6SMVEUDw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) | You are here! | n/a | [Maven Public Feedback](https://maven.com/aimakerspace/ai-eng-onramp/2/home#197f79) |
 
 ---
 
